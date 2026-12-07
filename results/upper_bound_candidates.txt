@@ -1,0 +1,44 @@
+# NEAR_MISS K=67 missing=1
+x = 14, y = 14, rule = B/S012345678
+8bo$8b2o$8bobo$6b3o2bo$5b2o3bo$2b5ob2ob2o$2bob2ob3obo$bo2bob4obo$2b2obob6o$o3bob2obobo$4bo3b4obo$2bobob3ob2o$7bo$4bobo2bo!
+
+# NEAR_MISS K=67 missing=1
+x = 13, y = 14, rule = B/S012345678
+8bo$8b2o$8bobo$3bo2b3o2bo$5b2o3bo$2b5ob2ob2o$2bob2ob3obo$bo2bob4obo$2b2obob6o$o3bob2obobo$4bo3b4o$2bobob3ob2o$7bo$4bobo2bo!
+
+# NEAR_MISS K=67 missing=1
+x = 15, y = 14, rule = B/S012345678
+11bo$8bobob2o$8b4ob2o$6bobobob2o$b3o2b7o$4b2o2b4obo$2bob3o2b3o$2bobo2bo5bo$5obob2obo$2o5bo$ob3obob2o$b2o2bo$$3bo!
+
+# NEAR_MISS K=67 missing=1
+x = 15, y = 14, rule = B/S012345678
+7bo$5b3o2bo$2b5ob2obo$2b4ob3o2bo$2ob4o3bo$4bob3ob5o$2bo4bobo2bo$5b6obo$4b2obob2o$3bob3obo$4bo$3bob3obo$4bo$5bobo!
+
+# NEAR_MISS K=67 missing=1
+x = 13, y = 14, rule = B/S012345678
+bo$2bobo2bobo$o2bobo$2bob2ob3obo$2bo3bo$2b3o2b3obo$4b2ob3obo$4bob7o$3bob2ob2obo$4bo2b6o$3b3ob2o$4b4ob2o$7b2o$5bo2bo3bo!
+
+# NEAR_MISS K=67 missing=1
+x = 15, y = 14, rule = B/S012345678
+3bo$4bobo2bobo$2bo2bobo$4bob2ob3obo$o3bo3bo$4b3o2b3obo$6b2ob3obo$6bob7o$5bob2ob2obo$6bo2b6o$5b3ob2o$6b4ob2o$9b2o$7bo2bo!
+
+# NEAR_MISS K=67 missing=1
+x = 13, y = 15, rule = B/S012345678
+5bo$bo$2bobo2bobo$o2bobo$2bob2ob3obo$2bo3bo$2b3o2b3obo$4b2ob3obo$4bob7o$3bob2ob2obo$4bo2b6o$3b3ob2o$4b4ob2o$7b2o$5bo2bo!
+
+# NEAR_MISS K=67 missing=1
+x = 13, y = 15, rule = B/S012345678
+6bo$bo$2bobo2bobo$o2bobo$2bob2ob3obo$2bo3bo$2b3o2b3obo$4b2ob3obo$4bob7o$3bob2ob2obo$4bo2b6o$3b3ob2o$4b4ob2o$7b2o$5bo2bo!
+
+# NEAR_MISS K=67 missing=1
+x = 13, y = 14, rule = B/S012345678
+bo$2bobo2bobo$o2bobo$2bob2ob3obo$2bo3bo$2b3o2b3obo$4b2ob3obo$4bob7o$3bob2ob2obo$4bo2b6o$3b3ob2o$4b4ob2o$bo5b2o$5bo2bo!
+
+# NEAR_MISS K=67 missing=1
+x = 15, y = 13, rule = B/S012345678
+5bo$7b2o$3b2obo$3bobob2obo$3b2obo4bo$b3ob2obob3o$o3b2o2bob2o$2b5obobo2bo$ob3ob5obobo$2b5obo2b2o$3b2o2b2obobo$7b3o$6bo!
+
+# NEAR_MISS K=67 missing=1
+x = 13, y = 13, rule = B/S012345678
+6bobo$6bobo$bobobob4o$o5bo3b2o$2b2obob4o$b2o4bobo$o2b8obo$3b3obob2obo$2b5obo3bo$bob2ob2o2b2o$3bo2b3o$3bobob2o$5b2o!
+
