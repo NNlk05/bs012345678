@@ -7,7 +7,9 @@ authors = [
     { name = "NNlk05", email = "helloworldfromnowheresville@gmail.com" }
 ]
 requires-python = ">=3.11"
-dependencies = []
+dependencies = [
+    "ortools>=9.15.6755",
+]
 
 [project.scripts]
 bs012345678 = "bs012345678:main"
